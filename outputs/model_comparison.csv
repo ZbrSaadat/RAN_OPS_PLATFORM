@@ -1,0 +1,4 @@
+Model,Accuracy
+Random Forest Classifier,0.9733
+Neural Network / MLP Classifier,0.86
+Support Vector Machine / SVM Classifier,0.86

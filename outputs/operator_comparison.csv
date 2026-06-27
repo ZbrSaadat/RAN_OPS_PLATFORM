@@ -1,0 +1,3 @@
+Operator,Samples,Avg_RSRP,Avg_RSRQ,Avg_SINR,Avg_DL_Mbps,Avg_UL_Mbps,Avg_Latency_ms,Avg_QoE_Score,Poor_Samples
+Operator A,300,-92.99,-10.69,16.56,314.49,63.24,38.63,63.31,41
+Operator B,300,-98.72,-10.62,13.43,274.86,55.65,39.6,54.56,82

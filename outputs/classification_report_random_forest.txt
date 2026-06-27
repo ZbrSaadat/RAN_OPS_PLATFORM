@@ -1,0 +1,13 @@
+Model: Random Forest Classifier
+Accuracy: 0.973
+
+              precision    recall  f1-score   support
+
+   Excellent       1.00      1.00      1.00         1
+        Fair       0.97      0.99      0.98        88
+        Good       0.97      1.00      0.98        30
+        Poor       1.00      0.90      0.95        31
+
+    accuracy                           0.97       150
+   macro avg       0.98      0.97      0.98       150
+weighted avg       0.97      0.97      0.97       150

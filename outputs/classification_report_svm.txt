@@ -1,0 +1,13 @@
+Model: Support Vector Machine / SVM Classifier
+Accuracy: 0.860
+
+              precision    recall  f1-score   support
+
+   Excellent       0.50      1.00      0.67         1
+        Fair       0.95      0.82      0.88        88
+        Good       0.79      0.90      0.84        30
+        Poor       0.76      0.94      0.84        31
+
+    accuracy                           0.86       150
+   macro avg       0.75      0.91      0.81       150
+weighted avg       0.88      0.86      0.86       150

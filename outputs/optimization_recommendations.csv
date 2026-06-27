@@ -1,0 +1,601 @@
+Operator,Latitude,Longitude,RSRP,RSRQ,SINR,DL_Throughput,Latency,Quality_Class,Problem_Type,Priority,Optimization_Recommendation
+Operator A,3.113693,101.692735,-112.4,-12.8,-7.6,5.0,61.1,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.117414,101.668827,-109.6,-19.4,-6.7,5.0,65.9,Poor,Composite RF/QoE Degradation,High,"Multiple KPIs are degraded together. Check serving-cell dominance, SINR trend, throughput floor, latency, antenna footprint, neighbor overlap, and busy-hour capacity. Prioritize this area for field verification and before/after optimization testing."
+Operator B,3.11505,101.673622,-110.9,-16.8,-8.4,5.0,57.5,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.117825,101.669139,-106.0,-13.7,-3.5,52.6,52.8,Poor,Composite RF/QoE Degradation,High,"Multiple KPIs are degraded together. Check serving-cell dominance, SINR trend, throughput floor, latency, antenna footprint, neighbor overlap, and busy-hour capacity. Prioritize this area for field verification and before/after optimization testing."
+Operator B,3.1175,101.664206,-100.4,-14.1,-7.7,5.0,51.5,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.116421,101.692067,-100.7,-8.9,-7.5,5.0,47.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.160204,101.707059,-104.8,-15.4,0.4,17.7,60.0,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.114582,101.675363,-103.4,-16.9,-5.5,5.0,31.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.115678,101.675781,-100.8,-14.2,-4.8,26.8,53.0,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.117152,101.689148,-97.7,-15.3,-4.3,35.9,61.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.114615,101.690303,-98.8,-13.2,-5.0,22.2,44.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.117294,101.674373,-105.5,-19.3,0.1,58.4,51.3,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118678,101.669691,-109.4,-14.8,0.3,135.5,53.5,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113108,101.68549,-100.1,-14.9,-0.9,5.0,48.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.154746,101.661867,-107.3,-11.7,2.0,100.9,59.5,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116507,101.671247,-102.6,-17.5,-2.0,75.6,49.9,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.162467,101.702346,-102.8,-10.0,2.7,43.8,62.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.159505,101.664795,-118.1,-10.3,7.3,155.1,49.2,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.114551,101.677435,-92.1,-14.2,-3.1,9.4,70.3,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.119828,101.707827,-106.5,-4.6,3.3,86.3,59.8,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.154639,101.659672,-111.6,-10.6,4.0,147.2,58.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.16053,101.707142,-94.1,-14.7,-3.9,12.4,52.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.114293,101.687249,-100.3,-13.8,0.5,58.2,60.3,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.149193,101.655469,-108.4,-6.7,3.6,131.3,61.1,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.117571,101.706911,-103.4,-7.0,3.3,59.8,52.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.157022,101.661525,-105.6,-7.7,1.9,87.4,42.9,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.145969,101.651739,-112.0,-8.1,4.0,170.9,45.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.116201,101.693763,-92.1,-14.2,-7.2,5.0,38.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.114299,101.679251,-101.8,-18.3,-1.7,98.8,38.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.113796,101.675141,-101.0,-13.0,0.2,95.4,47.5,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.114804,101.691902,-100.0,-17.6,0.9,84.5,50.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.112563,101.682596,-106.5,-13.5,3.9,120.7,46.7,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116007,101.694109,-90.8,-10.8,-3.3,5.0,41.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.117732,101.67148,-93.5,-10.6,-2.2,66.7,46.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.115545,101.687663,-105.8,-14.9,3.6,138.1,39.8,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.112973,101.676834,-95.6,-8.3,3.4,31.5,52.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.136686,101.651237,-113.3,-10.1,8.3,201.9,47.7,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.138829,101.724679,-112.0,-8.5,8.7,188.3,51.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.113337,101.675568,-91.3,-17.5,-3.9,115.6,58.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.158061,101.711805,-96.1,-10.3,4.1,69.4,64.2,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.155183,101.714632,-112.2,-4.5,14.0,115.2,54.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.130738,101.654398,-95.9,-7.0,2.0,93.5,59.3,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.149419,101.654872,-120.3,-7.7,10.6,252.9,40.3,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.11487,101.678139,-89.0,-19.7,-1.9,78.2,61.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.112677,101.687208,-88.3,-14.1,-3.9,59.3,46.9,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.130771,101.719325,-102.3,-9.2,3.3,116.9,37.2,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.153045,101.657287,-96.7,-9.1,4.9,53.2,50.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.112382,101.685694,-107.9,-10.8,3.6,223.9,42.1,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.147082,101.655739,-127.8,-2.4,13.7,256.2,47.3,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.116135,101.670727,-86.4,-15.6,-0.7,45.5,62.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.161223,101.702074,-95.7,-8.7,4.8,72.5,54.5,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.128319,101.719414,-106.7,-8.3,4.3,205.4,38.7,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.111737,101.684059,-86.6,-17.3,-1.1,5.0,41.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.129544,101.653644,-111.7,-10.1,9.0,203.7,37.8,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.122946,101.710907,-120.5,-6.0,13.7,303.3,50.3,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.113737,101.683881,-92.2,-13.8,3.5,77.6,53.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.113075,101.676247,-103.5,-12.2,4.3,212.7,46.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.114513,101.669127,-93.7,-11.5,1.6,94.5,38.1,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.114136,101.688822,-105.9,-14.5,3.9,193.1,19.5,Poor,Normal,High,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.111987,101.690576,-87.8,-15.8,-0.4,70.1,39.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.113969,101.678573,-95.0,-11.2,3.6,131.8,46.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.116857,101.689119,-91.9,-12.2,4.4,126.7,60.8,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.114722,101.689161,-95.9,-15.8,4.5,163.6,53.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.158322,101.714223,-93.3,-5.2,8.7,75.7,60.6,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.123814,101.71622,-99.7,-11.4,4.4,189.7,38.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.116296,101.680556,-89.0,-12.0,2.8,101.5,51.2,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.148597,101.653489,-111.8,-11.3,13.4,231.9,38.2,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.113154,101.668005,-80.7,-16.7,-1.6,65.3,52.3,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.1566,101.666912,-124.4,-10.8,13.4,391.8,48.6,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.11401,101.690086,-94.4,-14.7,4.7,146.1,44.9,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.114345,101.686788,-90.8,-17.7,3.4,138.5,50.7,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.154181,101.662825,-99.1,-8.8,8.1,212.6,60.3,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.125935,101.660551,-93.1,-9.9,5.9,172.5,64.2,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.153801,101.710889,-98.4,-9.5,17.2,106.5,78.5,Poor,Latency / Transport Issue,High,"RF may be acceptable but latency is high. Check transport/backhaul delay, core path, routing, QoS profile, test server distance, packet loss, and UPF/edge configuration."
+Operator B,3.157797,101.710391,-88.1,-10.0,4.7,77.0,48.4,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.161914,101.702428,-111.2,-9.5,22.7,135.9,46.6,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.115257,101.682009,-89.4,-14.5,3.6,156.5,47.5,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.146805,101.657376,-117.5,-6.0,19.0,337.4,54.9,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.160913,101.705615,-89.1,-11.6,9.5,108.8,65.3,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.160882,101.696964,-100.9,-9.3,18.5,131.5,62.8,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.15973,101.669052,-117.4,-11.6,16.2,377.9,49.0,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.13802,101.652981,-114.6,-10.2,13.8,334.2,31.3,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.156612,101.660391,-110.5,-7.8,14.5,299.2,42.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.155285,101.713149,-106.0,-12.5,22.6,166.0,62.1,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.122934,101.714203,-96.5,-7.0,12.1,226.1,67.2,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.115816,101.679735,-78.3,-14.0,1.1,87.5,39.7,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.119439,101.662862,-92.6,-13.3,8.7,231.0,64.5,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.115391,101.697727,-90.7,-8.9,4.1,211.8,40.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.163055,101.692184,-103.9,-12.5,16.5,291.1,67.3,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.113984,101.683663,-88.8,-12.1,7.1,221.1,64.5,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.112798,101.690043,-81.3,-13.0,3.5,139.9,47.2,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.126851,101.654517,-102.3,-12.2,15.2,306.0,63.7,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.163531,101.692385,-111.5,-8.2,18.2,299.9,32.7,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.16129,101.671479,-111.5,-9.6,16.4,349.7,38.6,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.15369,101.657135,-114.1,-12.0,15.1,379.0,26.7,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.136073,101.650863,-121.1,-6.5,17.7,421.4,25.9,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.162397,101.701128,-97.9,-8.7,22.3,123.1,63.0,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.139903,101.649549,-110.1,-6.3,15.6,384.5,50.6,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.159291,101.665253,-122.5,-5.4,20.9,422.9,42.9,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.147165,101.651386,-122.3,-12.7,24.4,392.9,41.9,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.142806,101.654207,-113.9,-11.6,18.6,407.0,43.8,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.155469,101.663399,-114.9,-12.5,18.8,376.5,27.1,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.112781,101.689332,-78.4,-13.5,2.9,139.3,30.6,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.113365,101.690436,-78.5,-17.8,3.4,133.4,30.3,Poor,Interference / Poor Quality Issue,High,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.150338,101.654647,-111.1,-13.1,19.3,356.8,37.0,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.152605,101.656778,-117.3,-7.3,20.0,459.2,39.3,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.153956,101.714822,-110.3,-8.3,18.5,403.0,45.2,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.152986,101.656692,-117.2,-10.1,20.5,441.6,33.8,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.148842,101.65339,-117.0,-10.6,22.1,423.9,30.6,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator B,3.13581,101.652401,-115.9,-11.6,21.9,455.2,29.4,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.132834,101.721322,-111.0,-9.0,21.7,440.4,44.2,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.160528,101.670249,-111.7,-9.5,21.1,443.8,37.0,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.111537,101.694646,-93.6,-11.3,18.4,312.3,66.0,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.15553,101.661854,-111.5,-10.6,18.3,504.1,30.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.156071,101.661702,-113.1,-9.6,23.0,457.3,29.2,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.147978,101.651936,-112.0,-1.9,22.8,445.7,23.7,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator A,3.157311,101.709238,-74.6,-4.9,20.9,149.0,72.2,Poor,Latency / Transport Issue,High,"RF may be acceptable but latency is high. Check transport/backhaul delay, core path, routing, QoS profile, test server distance, packet loss, and UPF/edge configuration."
+Operator A,3.153549,101.715689,-70.6,-13.4,20.7,148.7,68.5,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator A,3.119242,101.664574,-83.0,-13.2,14.5,290.6,64.9,Poor,General QoE Degradation,High,"QoE is degraded although one single root cause is not dominant. Review RF quality, throughput, latency, jitter, test server, and location-specific user experience. Correlate with OSS counters before final optimization action."
+Operator B,3.149439,101.65555,-116.7,-11.3,26.4,551.1,29.9,Poor,Mobility / 5G Fallback Issue,High,"5G continuity is unstable or fallback is observed. Check neighbor list, missing neighbors, handover thresholds, time-to-trigger, PCI confusion, 5G-LTE interworking, and coverage boundary."
+Operator A,3.154252,101.654967,-111.0,-14.7,21.7,480.0,23.4,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.143514,101.652454,-113.8,-10.0,28.5,509.6,35.5,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.141278,101.654236,-110.5,-11.7,27.8,517.9,32.2,Poor,Coverage Issue,High,"Check serving-cell coverage, antenna azimuth, mechanical/electrical tilt, shadowing/blockage, and weak dominance. Consider tilt/azimuth correction, coverage balancing, small cell, repeater, or new site if the hole is persistent."
+Operator B,3.118029,101.687845,-106.7,-15.7,6.8,123.9,59.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118124,101.675445,-108.4,-13.7,9.3,121.9,48.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.147942,101.656079,-105.9,-13.4,7.0,133.4,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.152712,101.657932,-109.0,-9.2,9.6,182.1,57.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.158492,101.711325,-103.7,-8.1,10.1,60.0,43.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153017,101.655474,-106.4,-9.3,5.4,174.3,33.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116056,101.697624,-106.1,-7.4,7.3,191.6,41.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120818,101.659982,-108.5,-10.0,8.4,207.0,40.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114086,101.680606,-96.0,-10.9,5.6,124.2,51.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.147713,101.657459,-110.0,-8.5,7.2,250.8,30.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162331,101.669349,-98.6,-12.1,6.2,97.0,29.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164667,101.696243,-104.6,-10.3,9.8,208.4,55.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.140444,101.653983,-102.9,-9.3,7.3,186.5,39.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.160954,101.703566,-99.8,-9.1,11.0,84.0,37.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160329,101.701789,-92.4,-13.0,9.1,70.8,53.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.125599,101.715912,-99.1,-6.6,6.6,188.1,41.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.16693,101.690256,-101.3,-13.1,8.5,209.0,47.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.112885,101.696257,-96.7,-12.9,8.7,165.0,55.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.138556,101.720899,-97.4,-12.3,9.8,164.9,58.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161499,101.699956,-101.3,-9.9,12.8,113.0,37.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116729,101.702594,-101.2,-11.4,6.7,239.1,44.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.13821,101.651934,-103.8,-15.2,10.7,245.6,55.7,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.161669,101.672276,-99.4,-12.1,5.4,162.4,18.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.1557,101.661438,-104.9,-11.5,8.7,250.0,39.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.14177,101.722475,-108.7,-13.2,12.5,237.6,37.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160468,101.671834,-103.6,-9.1,7.7,270.3,46.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163742,101.693281,-92.1,-13.7,5.2,127.7,41.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.127498,101.71536,-106.7,-10.5,8.4,227.7,17.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.115179,101.700187,-98.8,-9.5,8.9,191.4,47.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.158992,101.705624,-99.6,-9.5,16.1,114.7,57.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163728,101.682625,-100.7,-8.6,11.4,174.0,44.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114049,101.681845,-105.7,-20.3,7.7,235.2,18.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.135592,101.654501,-101.2,-9.2,10.4,188.2,40.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.120372,101.710683,-98.9,-7.1,10.9,201.1,58.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.159943,101.702188,-91.7,-6.7,9.2,80.4,43.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.155278,101.712311,-99.9,-8.3,17.5,99.3,55.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160179,101.711592,-103.7,-8.3,16.1,134.1,40.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.139383,101.722179,-104.1,-10.8,10.6,232.4,39.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.158669,101.662309,-107.2,-5.6,12.1,226.0,29.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.16247,101.674623,-99.5,-10.7,11.2,180.3,47.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161672,101.700688,-98.0,-7.7,15.1,101.1,50.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.16142,101.705239,-86.4,-10.1,6.7,76.5,51.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.157188,101.712046,-94.0,-8.3,12.0,88.6,47.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.165389,101.694306,-100.6,-8.2,8.1,283.5,56.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.119036,101.671815,-99.7,-16.0,8.7,196.8,34.2,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.161818,101.70851,-95.7,-7.8,12.6,103.4,45.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.154784,101.660999,-108.7,-4.5,11.9,293.9,39.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.154502,101.715839,-87.6,-6.1,11.4,37.0,55.1,Fair,Congestion / Capacity Issue,Medium,"RF is acceptable but throughput is low. Check PRB utilization, active users, scheduler behavior, QoS policy, backhaul capacity, carrier aggregation, and load balancing. Consider sector split, additional carrier, or small cell if busy-hour load is high."
+Operator A,3.117223,101.665657,-105.3,-15.6,14.1,248.8,52.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.155989,101.711347,-92.5,-9.9,11.1,101.9,49.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139492,101.719238,-103.3,-13.5,11.7,246.5,47.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114481,101.6857,-91.1,-11.3,6.4,164.4,45.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.146742,101.719366,-106.7,-8.3,12.8,277.6,41.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.151252,101.657719,-108.7,-9.9,14.7,286.9,43.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161212,101.699214,-90.2,-12.1,13.3,46.0,47.3,Fair,Congestion / Capacity Issue,Medium,"RF is acceptable but throughput is low. Check PRB utilization, active users, scheduler behavior, QoS policy, backhaul capacity, carrier aggregation, and load balancing. Consider sector split, additional carrier, or small cell if busy-hour load is high."
+Operator A,3.15874,101.70681,-103.0,-6.2,19.3,131.8,44.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.134636,101.654936,-89.1,-14.0,7.4,152.6,53.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118161,101.670976,-93.0,-13.9,8.4,165.4,43.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.159399,101.706641,-104.4,-11.0,20.3,152.9,49.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117417,101.669531,-88.0,-16.5,8.1,105.2,42.6,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.115975,101.680656,-88.5,-17.6,5.5,173.3,47.8,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.145211,101.652426,-99.6,-6.7,10.8,258.8,50.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114422,101.68318,-79.5,-15.6,5.0,97.4,59.9,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.163352,101.697665,-98.2,-7.6,12.0,235.0,54.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.138464,101.72171,-108.8,-5.0,13.7,328.5,41.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.129654,101.654692,-104.4,-9.5,13.5,253.3,37.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.150699,101.719008,-102.0,-14.2,15.1,225.7,47.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.139124,101.718489,-101.8,-9.8,11.6,257.1,39.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.138475,101.653549,-109.0,-10.6,14.9,321.2,43.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.158101,101.661057,-99.1,-13.5,10.6,262.4,48.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.155833,101.661199,-107.3,-12.0,15.0,318.0,51.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114701,101.67879,-98.5,-13.7,8.9,256.6,39.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.1448,101.652804,-109.8,-2.9,11.1,362.0,30.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114415,101.680498,-97.1,-13.8,9.4,238.9,42.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163555,101.681526,-107.4,-12.0,13.8,316.0,41.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.16488,101.686918,-87.9,-8.9,9.5,132.3,51.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113764,101.682323,-94.8,-15.7,7.7,250.4,45.1,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.130164,101.721328,-99.1,-12.9,6.3,287.7,27.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.138499,101.651705,-98.9,-10.8,10.5,226.0,31.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.117091,101.705195,-104.3,-12.9,14.9,300.4,54.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.156076,101.660768,-100.7,-8.3,11.7,237.2,32.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.121007,101.711205,-90.3,-8.6,9.0,175.7,48.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.141387,101.653589,-102.0,-7.3,12.3,268.2,39.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161128,101.704846,-76.2,-7.1,7.7,46.2,48.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116226,101.682709,-99.2,-11.3,12.0,225.4,37.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162957,101.692069,-100.8,-7.1,10.1,286.5,38.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.165455,101.676386,-103.0,-14.5,12.1,269.0,33.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.164798,101.686351,-93.4,-8.9,9.6,230.3,53.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116751,101.701208,-97.5,-11.8,11.3,247.2,46.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117683,101.671872,-97.8,-11.5,11.8,217.7,37.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.140664,101.651619,-98.2,-13.1,13.4,227.7,46.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148644,101.71738,-79.4,-6.0,6.7,100.4,54.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.134865,101.721794,-93.1,-12.2,11.2,211.7,49.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.152955,101.659159,-102.1,-9.8,14.0,271.7,40.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.137869,101.72105,-96.4,-9.0,10.6,235.4,37.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.139637,101.652935,-100.4,-9.6,13.6,253.7,40.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.150829,101.718173,-99.7,-13.8,12.2,277.3,42.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.152442,101.660504,-102.8,-5.8,13.2,268.2,28.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.121925,101.660531,-90.6,-6.3,9.6,209.6,49.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.115162,101.697442,-95.7,-15.3,6.0,243.0,14.3,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.160955,101.703285,-86.3,-12.2,13.7,83.2,50.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.131712,101.720515,-102.7,-9.6,12.0,305.4,31.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118864,101.666073,-108.7,-13.6,13.3,377.5,32.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120256,101.71201,-98.5,-11.4,11.1,283.7,38.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148656,101.718261,-90.7,-6.1,12.8,161.0,45.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.1596,101.704288,-92.1,-9.8,15.9,113.1,39.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162601,101.679362,-84.7,-14.0,9.6,127.7,44.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.144579,101.652311,-91.0,-12.4,12.3,210.1,54.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163645,101.692769,-97.9,-13.9,12.0,296.9,46.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.141457,101.720949,-99.9,-9.4,10.6,295.4,27.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161798,101.692836,-107.6,-11.1,15.0,354.3,33.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.133148,101.719374,-96.7,-8.1,11.7,257.7,36.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148955,101.653339,-108.1,-10.4,18.0,384.4,57.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163999,101.692694,-92.8,-8.4,11.6,217.2,41.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.137392,101.723088,-97.9,-13.5,12.4,272.4,38.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153759,101.712296,-106.5,-9.7,27.9,165.8,47.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153495,101.714256,-99.3,-8.3,16.6,249.6,45.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.145534,101.722896,-99.3,-7.3,13.5,298.9,42.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.144149,101.722514,-107.9,-3.9,19.2,323.0,40.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122185,101.660124,-94.9,-13.9,11.8,282.3,48.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.129646,101.653052,-105.3,-8.9,17.6,330.9,45.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.115182,101.681865,-94.2,-8.3,11.8,242.6,38.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.11623,101.693978,-94.0,-19.9,13.3,227.8,41.5,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.155822,101.664515,-93.2,-10.2,11.1,248.9,39.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160456,101.705847,-96.5,-11.7,21.7,140.6,47.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.129791,101.652661,-94.5,-8.2,13.4,242.5,43.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.121297,101.666022,-101.4,-12.9,13.9,269.3,18.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162108,101.686228,-84.4,-13.9,5.5,222.4,39.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114772,101.676572,-89.3,-13.5,10.0,233.3,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162552,101.683697,-101.0,-10.9,11.8,312.1,21.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.123437,101.71395,-91.3,-7.7,12.8,225.2,46.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.143592,101.651906,-91.8,-16.8,11.9,217.6,36.2,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.118312,101.708913,-85.7,-8.9,9.5,235.1,57.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162792,101.684281,-86.0,-16.5,8.8,214.2,44.8,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.161897,101.704922,-92.4,-5.4,20.7,132.6,53.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.119589,101.664937,-101.0,-5.6,18.1,298.1,50.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163974,101.674548,-96.6,-9.9,14.2,272.8,41.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.120692,101.711823,-102.5,-12.2,15.8,298.1,28.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.145098,101.722007,-92.5,-11.5,10.8,286.5,46.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.116067,101.699843,-107.7,-11.1,17.7,383.0,41.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.122786,101.665457,-97.0,-12.0,14.4,286.7,43.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.123249,101.657443,-93.5,-7.7,10.2,283.8,36.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114977,101.697692,-105.8,-13.0,17.0,382.0,45.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.121206,101.663867,-90.8,-18.2,12.5,243.4,47.1,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.126237,101.719895,-91.1,-3.7,13.4,234.2,46.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.15116,101.716264,-100.3,-6.7,16.2,304.9,39.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.159878,101.669325,-90.9,-9.6,14.4,247.0,56.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.165035,101.690208,-88.2,-9.9,11.8,211.2,43.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.123416,101.661993,-89.1,-8.1,10.3,212.9,30.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126834,101.65541,-101.7,-9.9,12.9,375.4,36.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.136559,101.65216,-84.7,-4.3,9.7,225.1,52.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.124636,101.714167,-94.7,-5.8,13.3,277.9,40.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164096,101.698052,-93.6,-11.4,20.4,140.2,38.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163758,101.677695,-94.7,-4.0,16.2,294.6,59.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.156052,101.666582,-92.7,-11.9,12.3,311.3,52.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.157467,101.711028,-93.3,-12.4,21.5,133.5,42.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.117309,101.672712,-90.2,-18.9,10.0,243.6,27.6,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.159135,101.710399,-93.7,-6.9,19.7,160.0,37.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.131902,101.653543,-90.3,-13.4,11.6,275.2,46.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.116486,101.674234,-92.6,-16.3,13.9,276.6,48.1,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.125437,101.720702,-109.3,-12.2,20.4,377.3,35.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117234,101.66812,-92.0,-9.4,12.4,296.2,48.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.133871,101.718497,-107.5,-8.0,16.6,400.7,28.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162727,101.673845,-92.6,-6.1,11.2,295.6,35.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.135175,101.654875,-107.1,-13.9,18.7,402.7,41.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.138172,101.721684,-96.1,-12.0,14.3,298.7,36.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114126,101.67434,-93.6,-15.0,12.8,331.3,50.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.150386,101.719017,-96.0,-7.7,14.6,304.7,39.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124773,101.657366,-90.9,-10.1,12.5,270.1,41.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139498,101.652477,-106.1,-10.3,20.6,378.8,47.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.141979,101.654138,-103.3,-12.3,16.5,372.9,35.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.156305,101.713389,-93.5,-9.0,19.9,170.8,36.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.1177,101.665571,-82.8,-13.3,10.8,175.3,39.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.130002,101.715532,-89.2,-8.7,10.1,277.6,37.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148923,101.720028,-94.5,-10.1,16.1,280.4,45.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.154452,101.718109,-95.1,-9.8,16.0,285.3,43.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123608,101.713427,-88.8,-9.7,11.1,237.4,30.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.116819,101.670046,-88.2,-15.6,8.6,223.8,14.4,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.153143,101.715101,-92.8,-11.0,13.7,278.4,38.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.156769,101.659188,-101.8,-14.5,16.0,350.2,30.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.123667,101.718687,-107.6,-8.7,20.7,421.7,51.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164211,101.688283,-84.3,-11.9,12.0,206.6,46.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163557,101.674456,-94.4,-7.5,15.1,301.2,44.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122423,101.712724,-101.2,-7.0,19.4,346.7,48.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.14219,101.723472,-87.4,-12.6,10.3,243.5,30.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113715,101.700068,-91.7,-5.7,14.7,256.8,38.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.147436,101.721261,-87.4,-12.1,14.3,218.4,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.15481,101.661742,-93.5,-8.9,16.4,261.7,39.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.131676,101.654597,-97.9,-11.9,17.4,350.4,52.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.13363,101.723547,-104.6,-9.5,17.2,400.2,34.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.125312,101.65636,-80.2,-14.8,8.4,235.3,50.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.128822,101.717465,-106.1,-10.6,17.5,410.2,30.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.131043,101.723392,-88.7,-12.4,9.7,290.4,33.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139726,101.652877,-107.2,-8.7,22.2,326.4,23.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161171,101.703182,-89.7,-10.5,20.3,150.3,41.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117192,101.666946,-90.7,-19.2,12.5,288.4,36.3,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.113082,101.700026,-77.0,-14.2,6.0,198.6,22.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.140738,101.649841,-91.6,-3.1,12.8,287.9,33.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.134972,101.72026,-97.3,-9.9,15.0,352.1,37.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.12915,101.715455,-90.5,-16.8,12.0,349.0,52.7,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.14242,101.723874,-86.7,-9.1,11.5,270.6,42.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120993,101.70823,-86.4,-14.2,10.4,294.8,44.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.149889,101.655669,-109.7,-9.3,19.4,416.4,17.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.160882,101.705896,-86.1,-11.2,20.0,112.0,37.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.116945,101.709835,-90.8,-11.2,14.6,288.6,41.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159478,101.669166,-99.2,-8.2,15.5,385.1,36.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.154015,101.714334,-79.7,-10.4,16.0,124.1,47.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.138483,101.652919,-93.2,-12.7,14.1,323.4,37.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.133178,101.655294,-90.0,-4.0,13.8,287.2,39.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.141604,101.726348,-98.1,-12.2,18.0,344.2,40.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164121,101.693867,-93.7,-11.3,17.3,305.9,44.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.146577,101.718305,-103.0,-12.6,18.9,350.7,21.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.141613,101.723983,-106.3,-10.1,20.7,418.3,37.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.12143,101.65946,-102.6,-10.4,20.5,334.5,26.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124139,101.714449,-84.4,-9.9,12.8,278.9,54.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.157967,101.666199,-94.5,-6.3,15.8,340.8,41.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161381,101.678822,-103.2,-4.9,17.9,395.2,27.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.136659,101.652441,-101.4,-8.3,16.8,405.7,33.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161169,101.697672,-81.3,-4.8,18.0,141.5,52.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160711,101.703434,-89.5,-12.4,24.0,170.3,54.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.150384,101.654665,-105.5,-13.2,19.3,393.8,21.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163994,101.681701,-86.8,-7.0,13.3,267.3,38.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.148805,101.718601,-89.6,-7.6,11.1,309.5,25.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153804,101.713232,-94.2,-13.6,25.0,183.4,39.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.125567,101.717306,-92.5,-13.3,17.6,292.5,42.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162241,101.668853,-93.0,-16.3,13.6,349.0,35.0,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.121779,101.708688,-104.0,-13.1,21.3,386.3,36.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.128754,101.654801,-80.1,-7.5,11.3,189.1,32.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.129584,101.721247,-99.7,-7.7,17.9,397.9,41.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159451,101.674178,-97.6,-9.2,17.3,374.5,37.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153589,101.660876,-107.2,-6.4,21.7,393.3,20.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.15681,101.710681,-95.5,-7.8,27.2,198.8,45.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.142336,101.72112,-84.9,-12.1,16.6,251.5,54.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.155098,101.658232,-97.4,-4.7,17.6,378.7,40.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.146139,101.721555,-93.3,-13.6,16.7,382.6,56.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.132899,101.655103,-103.2,-13.6,20.8,397.9,35.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.119942,101.663195,-102.9,-11.5,20.5,348.9,17.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.15695,101.717439,-78.1,-11.6,18.0,137.7,46.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159565,101.672925,-109.6,-14.7,22.6,456.1,30.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.158247,101.711703,-86.8,-5.3,23.2,181.8,56.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114554,101.694904,-88.6,-15.1,16.9,303.2,51.8,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.155672,101.713055,-86.4,-8.1,23.6,145.7,48.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123963,101.661442,-91.6,-18.6,17.1,307.3,38.7,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.158987,101.709178,-89.6,-11.6,25.2,167.5,48.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.152788,101.714447,-94.3,-7.8,17.0,405.6,56.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.151774,101.716433,-102.9,-12.7,24.4,386.7,49.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.147162,101.651237,-100.5,-9.2,20.9,413.8,49.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.150283,101.718328,-93.1,-11.6,14.9,374.3,39.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.158809,101.665721,-106.8,-17.4,20.0,461.8,29.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.146749,101.651496,-92.5,-8.0,14.7,358.3,35.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.145932,101.718463,-99.7,-5.4,18.8,410.8,39.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164432,101.694552,-91.7,-10.1,17.8,322.3,44.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.140126,101.721519,-93.3,-14.8,15.6,357.5,35.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.147568,101.651268,-104.9,-6.1,23.5,456.6,54.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117396,101.667432,-82.5,-15.5,8.0,314.3,30.7,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.147673,101.721706,-78.1,-1.5,9.9,224.2,23.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159821,101.671469,-98.7,-12.0,18.7,390.4,35.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.130389,101.719045,-93.6,-4.9,17.9,337.9,37.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.132841,101.719537,-94.5,-14.1,20.2,331.4,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161563,101.677609,-104.2,-14.6,16.8,439.0,11.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.127832,101.655527,-92.1,-8.2,16.2,349.8,38.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.135791,101.65384,-98.4,-11.1,18.9,399.9,38.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.126011,101.659181,-91.4,-6.3,19.5,323.9,50.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.160919,101.701362,-88.4,-11.9,26.2,165.0,50.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.12785,101.720033,-93.0,-8.2,18.4,355.0,46.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.115945,101.67231,-82.2,-12.9,9.2,312.9,33.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117019,101.705506,-93.9,-11.0,19.1,350.8,43.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.143158,101.722281,-104.5,-3.2,18.4,464.6,24.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114397,101.696396,-93.7,-6.6,18.0,373.4,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.127053,101.656865,-91.4,-6.6,18.8,325.8,41.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.132757,101.651836,-88.3,-11.1,14.1,359.8,41.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.157375,101.665356,-106.3,-13.0,22.0,455.2,27.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.119967,101.716208,-91.2,-14.0,19.2,331.1,44.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.131434,101.718332,-100.4,-9.0,21.8,384.5,30.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.145337,101.723409,-102.4,-10.6,21.3,461.6,41.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.158786,101.71015,-85.4,-13.0,23.3,171.8,40.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124336,101.66094,-89.0,-9.7,15.6,357.6,40.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.126933,101.655313,-89.0,-8.8,16.6,352.1,43.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162064,101.674493,-109.0,-16.4,25.9,461.4,32.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162735,101.685772,-83.9,-10.0,15.8,284.5,41.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.118857,101.661466,-99.7,-9.0,21.9,424.3,43.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120236,101.70544,-95.1,-9.2,17.6,437.9,44.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159011,101.702146,-77.7,-12.4,20.9,135.7,37.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123065,101.660617,-90.9,-15.3,18.7,349.8,41.3,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.159402,101.661397,-100.8,-18.3,22.5,430.8,39.5,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.128779,101.721284,-89.4,-12.9,17.1,360.7,42.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.135701,101.650716,-85.1,-15.2,15.3,319.6,39.4,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.165424,101.686598,-97.3,-10.4,18.9,451.6,42.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164153,101.678228,-94.8,-9.2,21.8,355.7,36.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.14805,101.655687,-108.0,-7.8,24.3,516.9,32.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.125419,101.716809,-85.2,-10.0,17.3,298.5,37.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.16421,101.68224,-87.6,-5.1,15.5,374.7,40.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.150438,101.720273,-87.2,-12.7,17.0,332.9,37.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.130109,101.718168,-91.8,-11.2,20.2,352.7,37.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164729,101.68945,-101.5,-8.9,21.7,426.6,21.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.15702,101.706926,-87.1,-11.0,26.4,188.0,40.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.146951,101.721638,-97.5,-18.0,23.9,387.1,40.1,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.132257,101.653356,-86.6,-7.7,16.8,376.3,45.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.119316,101.700632,-90.0,-10.4,18.1,399.6,42.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.151845,101.6559,-87.3,-7.1,15.8,384.0,37.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.124531,101.713778,-103.4,-11.2,22.2,492.0,29.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124263,101.715454,-91.4,-15.3,15.8,459.5,40.1,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.160829,101.666731,-91.5,-7.7,21.8,364.9,42.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.160384,101.667939,-100.8,-11.7,23.3,442.2,28.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148602,101.658321,-92.9,-14.8,18.2,443.0,38.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.164474,101.687246,-83.6,-15.6,13.5,337.3,22.3,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.162447,101.695478,-107.0,-12.3,26.6,479.0,26.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.14804,101.722298,-90.0,-3.6,20.0,390.0,42.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118164,101.70646,-72.7,-10.1,15.6,298.1,35.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122178,101.714422,-92.1,-5.9,20.5,412.0,40.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.121407,101.704712,-96.7,-10.9,24.1,443.7,47.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.135816,101.719994,-99.3,-10.5,24.3,457.7,39.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.165145,101.676486,-87.9,-8.6,16.9,410.8,36.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113443,101.693281,-76.3,-13.7,17.5,322.6,48.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.132929,101.722714,-83.6,-9.9,16.7,363.6,38.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.158024,101.667498,-82.6,-10.8,18.0,354.2,47.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.13655,101.651065,-84.2,-11.5,20.5,328.3,40.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.127544,101.654804,-81.0,-8.8,17.0,363.4,47.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.118359,101.706389,-94.9,-8.5,23.8,432.6,39.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120799,101.663474,-98.5,-16.8,24.1,468.4,34.9,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.163528,101.677349,-101.0,-11.2,23.5,507.8,28.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.134806,101.721553,-91.7,-14.0,21.5,420.4,36.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.159583,101.702001,-85.5,-15.5,26.3,213.2,25.6,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.127578,101.655619,-77.2,-14.5,16.8,345.1,41.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139457,101.724491,-86.9,-14.0,20.3,379.9,38.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.133809,101.652956,-85.9,-11.2,18.7,413.2,45.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.145461,101.719731,-101.3,-14.1,24.9,488.6,28.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148375,101.653237,-95.4,-15.6,25.1,427.1,38.4,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.113226,101.705945,-105.8,-7.2,26.0,488.7,8.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.130275,101.652517,-103.2,-6.9,26.6,501.4,27.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.135046,101.72178,-95.5,-10.1,24.0,464.4,39.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.11895,101.664525,-86.9,-11.6,22.8,382.1,47.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.145894,101.721628,-89.1,-11.5,20.4,430.8,38.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.160284,101.697347,-104.5,-7.0,27.7,505.6,25.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163725,101.67241,-88.5,-9.5,23.2,389.2,42.4,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.120725,101.706617,-83.7,-10.3,19.6,364.6,35.8,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.132265,101.652556,-87.5,-10.8,20.7,416.5,39.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114648,101.697887,-79.6,-18.9,18.2,363.0,44.6,Fair,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.132006,101.719145,-90.7,-13.2,22.5,426.5,36.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.130942,101.654506,-86.6,-11.4,21.8,390.3,40.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123253,101.713577,-101.7,-13.9,32.7,549.2,39.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124478,101.661091,-83.8,-10.5,18.4,429.2,36.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124905,101.662309,-101.4,-5.6,26.6,493.2,10.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164533,101.683208,-84.5,-6.4,20.8,466.0,53.1,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.122606,101.659887,-76.6,-11.0,20.6,385.3,46.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.129289,101.656171,-101.2,-6.3,26.7,519.4,11.2,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.146304,101.718644,-89.1,-16.7,21.2,477.9,32.5,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.148153,101.720921,-90.7,-16.6,21.6,476.4,24.2,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.141986,101.721338,-96.0,-10.3,27.5,535.3,36.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.146594,101.721972,-92.6,-12.7,24.8,531.8,36.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.157447,101.659243,-93.4,-7.6,26.7,495.1,40.5,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114466,101.703449,-95.2,-14.2,29.0,539.4,41.0,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.127151,101.717691,-83.4,-8.3,23.1,454.3,40.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163166,101.679185,-81.0,-16.0,19.4,414.8,15.4,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator B,3.14915,101.719856,-84.3,-10.0,27.4,439.8,39.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.147801,101.72004,-85.3,-15.4,26.6,473.7,32.2,Good,Interference / Poor Quality Issue,Medium,"RSRP is acceptable but quality is poor. Review PCI planning, overshooting cells, beam/SSB configuration, neighboring cell overlap, and interference sources. Tune tilt, azimuth, neighbor relation, and interference coordination."
+Operator A,3.115548,101.705288,-83.2,-11.8,24.2,507.1,37.7,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.125584,101.65587,-87.8,-9.5,34.9,654.1,42.9,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.16335,101.685673,-71.9,-11.8,24.6,475.4,36.3,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114042,101.695744,-75.8,-12.0,28.3,515.5,44.6,Fair,Normal,Medium,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.131649,101.71925,-99.9,-9.7,13.2,181.5,28.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.119422,101.709072,-99.6,-14.0,14.2,292.8,31.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.119123,101.705026,-95.6,-11.0,13.3,253.3,30.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.139007,101.651519,-99.4,-9.9,13.3,298.9,19.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.164752,101.686914,-95.1,-13.1,13.6,296.3,30.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123922,101.715555,-95.7,-14.3,15.5,287.2,30.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.144793,101.655133,-96.8,-8.8,14.8,330.1,28.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122699,101.6587,-94.0,-10.1,13.8,294.8,23.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126065,101.660025,-97.3,-11.8,18.5,294.4,30.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.115409,101.69508,-87.8,-8.8,14.7,236.2,34.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113429,101.691672,-97.0,-9.3,17.0,328.9,32.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.124729,101.658001,-90.5,-9.1,14.5,279.0,34.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120417,101.662458,-90.3,-13.5,13.8,303.7,34.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.148941,101.654043,-94.6,-7.4,15.0,326.5,24.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163676,101.683075,-91.0,-7.5,16.9,268.1,33.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.121593,101.662947,-91.4,-6.2,16.2,263.7,25.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.114908,101.695508,-99.3,-10.9,17.4,397.0,32.8,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.13179,101.653579,-95.9,-10.3,14.3,395.5,30.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.16113,101.669521,-93.0,-12.2,16.4,298.7,22.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.12181,101.71192,-91.5,-12.6,16.5,315.2,34.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.146411,101.655224,-98.5,-13.2,19.2,350.1,26.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162812,101.670257,-87.8,-14.0,15.7,284.4,33.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.13307,101.719072,-97.4,-7.5,18.5,361.5,26.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.12507,101.713797,-91.0,-9.1,16.5,291.6,23.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.117793,101.690369,-90.8,-12.5,15.6,287.7,17.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.128904,101.655204,-93.3,-11.8,19.0,290.0,22.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.166693,101.686612,-89.3,-9.8,15.8,320.1,32.8,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.125136,101.718322,-98.2,-8.9,17.9,371.5,15.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162976,101.691342,-87.1,-8.0,13.5,304.0,21.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.137543,101.724254,-94.3,-11.9,16.5,355.7,19.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.151989,101.658551,-99.8,-12.3,20.0,426.6,34.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.137965,101.719591,-95.6,-11.5,18.6,349.7,19.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.142799,101.65224,-93.5,-13.8,17.3,357.4,23.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.1173,101.6651,-97.5,-11.6,20.1,390.6,28.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.144977,101.652605,-97.7,-4.4,18.0,416.7,23.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162579,101.690207,-96.7,-11.1,19.3,404.8,31.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161675,101.671267,-98.3,-13.5,18.8,451.6,30.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123027,101.664279,-92.2,-12.7,16.3,380.7,19.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163502,101.693853,-83.7,-9.4,16.3,302.1,33.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.161476,101.693166,-92.7,-7.3,18.3,372.5,23.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139919,101.653595,-84.6,-9.0,14.8,311.0,22.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.139467,101.723634,-93.0,-7.4,17.1,394.3,21.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.118385,101.703821,-96.9,-10.4,17.3,445.0,20.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.134109,101.720708,-87.5,-3.2,17.0,303.7,18.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.155209,101.661884,-93.8,-11.0,20.3,387.1,30.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162222,101.691649,-88.8,-5.7,17.4,347.9,26.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.13059,101.657146,-95.4,-6.0,20.7,411.8,32.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.126181,101.720098,-92.8,-14.4,18.9,391.7,28.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126495,101.718297,-99.6,-10.7,19.9,500.6,31.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.132886,101.719274,-93.9,-5.6,19.3,418.0,27.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.119558,101.701489,-84.2,-5.5,15.7,345.2,30.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.1596,101.672659,-97.3,-7.5,20.1,422.2,15.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161962,101.690405,-84.7,-5.4,16.3,342.0,28.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162461,101.697448,-91.1,-9.7,18.8,386.9,25.8,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163126,101.695223,-93.1,-5.2,19.3,414.8,27.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.153188,101.71382,-84.7,-9.2,14.3,385.5,31.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.149261,101.718073,-91.7,-8.6,19.3,364.1,17.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.11487,101.699978,-96.3,-0.8,21.3,432.6,26.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.151984,101.719983,-88.8,-8.8,18.7,368.9,27.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.121392,101.666214,-87.9,-8.6,19.1,361.4,32.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.161735,101.677738,-94.5,-9.8,20.2,398.6,17.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.163271,101.685254,-86.4,-7.2,14.9,360.6,14.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.164523,101.70006,-89.6,-10.1,31.5,216.3,34.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.126494,101.656297,-89.4,-8.9,19.4,317.1,8.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163053,101.678985,-95.2,-7.6,22.4,407.0,24.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.146468,101.652498,-92.8,-8.6,23.9,383.2,35.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.115447,101.692401,-90.6,-11.4,22.2,367.1,27.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163436,101.683092,-92.3,-10.7,20.7,426.2,29.8,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.153362,101.656735,-90.0,-11.7,19.9,400.4,27.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159465,101.668769,-92.6,-12.9,22.9,399.0,26.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.145227,101.722649,-88.9,-13.5,21.4,383.4,31.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.120013,101.707427,-88.3,-3.1,18.0,445.1,34.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.120206,101.707514,-90.9,-10.3,18.7,406.9,12.5,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.128979,101.653354,-77.5,-7.1,17.5,329.1,33.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.153352,101.661981,-97.4,-11.6,23.2,472.5,26.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.121688,101.714808,-93.3,-8.8,21.6,460.1,32.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.159995,101.668919,-82.1,-9.8,17.6,359.8,30.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.140102,101.651451,-94.9,-12.2,21.3,472.7,24.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.129194,101.719399,-91.2,-4.9,20.5,473.9,30.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.113654,101.695696,-98.2,-10.3,25.7,532.8,30.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114408,101.701444,-88.1,-9.1,22.1,399.4,25.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.135126,101.721271,-94.9,-3.3,21.8,483.3,15.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.132651,101.718837,-81.0,-7.4,16.1,387.6,19.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.165036,101.692151,-95.2,-8.0,23.5,489.6,23.6,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.14955,101.72091,-95.9,-13.6,26.2,484.7,33.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.128155,101.658784,-99.7,-8.3,25.9,539.1,16.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.133922,101.719442,-97.7,-11.8,27.2,440.4,13.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.141176,101.723165,-80.8,-8.7,17.1,413.5,27.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.117378,101.701159,-92.3,-13.3,23.5,481.7,27.0,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.162409,101.675261,-93.0,-11.3,26.9,446.6,23.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.114921,101.702651,-65.6,-3.0,20.8,387.5,33.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.152984,101.716316,-80.1,-11.7,20.5,400.1,29.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.11836,101.707252,-88.8,-5.6,22.2,484.5,19.3,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.141957,101.65295,-89.5,-8.7,23.8,484.1,23.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.138769,101.652374,-89.9,-8.6,26.8,438.8,21.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.15101,101.718276,-95.3,-8.4,29.3,597.2,28.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126407,101.654373,-90.0,-14.3,25.1,507.5,30.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126588,101.716252,-90.2,-9.5,26.7,556.5,34.8,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.163195,101.678776,-79.0,-10.1,20.0,442.2,28.2,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.120181,101.663416,-84.9,-10.7,22.1,449.7,16.8,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.136023,101.719785,-93.5,-11.1,29.6,470.3,22.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.123955,101.713301,-94.3,-14.1,28.8,578.9,23.3,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.132081,101.653219,-81.0,-11.1,17.1,460.7,8.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.13633,101.723663,-92.6,-10.6,28.7,561.9,22.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.126395,101.715608,-85.8,-7.5,23.5,518.1,21.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.131929,101.651667,-85.9,-7.3,26.7,458.1,24.4,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.119126,101.707582,-87.6,-9.7,26.8,611.4,29.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.13077,101.650189,-85.9,-7.4,24.8,557.6,26.1,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162396,101.677399,-87.7,-7.0,24.8,495.4,15.5,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.13584,101.722255,-87.2,-7.9,26.9,485.2,24.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.162516,101.681878,-84.9,-11.5,24.5,493.8,21.9,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122187,101.706119,-82.5,-7.3,22.4,496.5,20.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator B,3.122216,101.662466,-82.2,-10.6,23.8,529.1,26.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.139669,101.720128,-86.7,-12.0,30.4,588.2,21.7,Good,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.16174,101.673781,-83.4,-11.2,28.8,532.4,19.2,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.137166,101.721141,-82.6,-13.3,29.8,541.6,17.2,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
+Operator A,3.136433,101.65511,-82.6,-8.9,32.7,585.4,8.0,Excellent,Normal,Low,Network condition is acceptable. Continue monitoring and compare busy-hour trend.
